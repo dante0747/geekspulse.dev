@@ -148077,5 +148077,21 @@
   "sponsored::Cryptography for normies – A brief primer on keys, tactics, and threats": "yes",
   "sponsored::Mike C. Fletcher: Semi-Procedural Cars": "yes",
   "summary::Poor man’s dynamic derivations": "Nix's dynamic derivations feature allows the structure of the build graph to depend on the results of running a program, enabling a more flexible and dynamic build system. This feature can be used to bypass the import-from-derivation restriction, which pauses the evaluator to run a build, and instead capture the output of a program as an input to other derivations. This can be achieved using the builtins.exec function, which can be used to run a program during evaluation, capturing its output as an input to other derivations. This feature is particularly useful for deterministic environments, such as Rewind, where the CPU model, clock, and kernel's randomness are inputs that can be controlled.",
-  "summary::Cryptography for normies – A brief primer on keys, tactics, and threats": "Cryptography for normies - A brief primer on keys, tactics, and threats, by Yael Grauer, explores the basics of symmetric and asymmetric cryptography, highlighting the importance of understanding these concepts to protect the internet from potential quantum attacks."
+  "summary::Cryptography for normies – A brief primer on keys, tactics, and threats": "Cryptography for normies - A brief primer on keys, tactics, and threats, by Yael Grauer, explores the basics of symmetric and asymmetric cryptography, highlighting the importance of understanding these concepts to protect the internet from potential quantum attacks.",
+  "Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay o": "DevOps",
+  "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place": "DevOps",
+  "Kinference Adds Policy-Driven Inference Control to Kubernetes": "DevOps",
+  "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof r": "DevOps",
+  "Analyzing the Buildkite incident on Nov 11, 2026": "DevOps",
+  "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, star": "DevOps",
+  "sponsored::Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof r": "yes",
+  "sponsored::Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay o": "yes",
+  "sponsored::Kinference Adds Policy-Driven Inference Control to Kubernetes": "yes",
+  "sponsored::Microsoft releases emergency fix for Windows Bluetooth issues": "yes",
+  "sponsored::Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place": "yes",
+  "sponsored::Analyzing the Buildkite incident on Nov 11, 2026": "yes",
+  "sponsored::Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex": "yes",
+  "sponsored::Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches": "yes",
+  "sponsored::Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, star": "yes",
+  "summary::Analyzing the Buildkite incident on Nov 11, 2026": "Buildkite's incident on November 11, 2026, involved the automatic running of build jobs against multiple commits pushed to the git server, resulting in a build history status that showed multiple pending builds. This issue highlights the growing concern of CI-related saturation incidents in the future as companies move away from human code review."
 }
