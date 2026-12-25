@@ -155320,5 +155320,17 @@
   "sponsored::Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)": "yes",
   "sponsored::New Floating Point Parsing/Formatting Implementation": "yes",
   "summary::Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)": "The Broadcom WPS RCE exploit, also known as the Askey RTF3505VW port, allows for remote code execution on the Askey RTF3505VW (Movistar GPON HGU) router by injecting a fake WPS handshake and executing MIPS32 big-endian shellcode as root on the router. This vulnerability can be exploited to change the router's Wi-Fi SSID and password, open a bind shell on a specified port, and even take control of the router.",
-  "summary::New Floating Point Parsing/Formatting Implementation": "A new floating-point parsing and formatting algorithm has been implemented into the zig standard library, based on a set of articles by Russ Cox. This new implementation is backwards-compatible and is expected to see significant performance improvements, with ~2x faster formatting and ~10-20% faster parsing. The implementation also includes improved handling of edge cases, such as full precision output and rounding behaviour, and requires support for floating-point types larger than f64."
+  "summary::New Floating Point Parsing/Formatting Implementation": "A new floating-point parsing and formatting algorithm has been implemented into the zig standard library, based on a set of articles by Russ Cox. This new implementation is backwards-compatible and is expected to see significant performance improvements, with ~2x faster formatting and ~10-20% faster parsing. The implementation also includes improved handling of edge cases, such as full precision output and rounding behaviour, and requires support for floating-point types larger than f64.",
+  "The 5 most exciting energy innovations I've seen in 2026": "DevOps",
+  "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and ed": "DevOps",
+  "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux": "General",
+  "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL": "DevOps",
+  "Evenlab, a new color space": "General",
+  "sponsored::The 5 most exciting energy innovations I've seen in 2026": "yes",
+  "sponsored::X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and ed": "yes",
+  "sponsored::AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL": "yes",
+  "sponsored::Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux": "yes",
+  "sponsored::Evenlab, a new color space": "yes",
+  "summary::Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux": "Regolith is a productivity-focused desktop environment for Debian and Ubuntu Linux, offering a range of features including i3 and Sway window managers, integration with other components, and a simple and consistent system management system. It provides a complete desktop experience with a focus on keyboard-driven workflows and includes tools for managing layout, navigating windows, and accessing system management capabilities.",
+  "summary::Evenlab, a new color space": "Evenlab is a color space that measures the strength and weakness of various color spaces, including CIELAB, CAM16, IPT, and Oklab. It evaluates each color space based on its ability to accurately match human perception, with Evenlab scoring higher in eight out of eleven tests and lower in one. Evenlab's strengths lie in its ability to accurately match colors, particularly in small differences, and its suitability for use in CSS files and color pickers."
 }
