@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T03:14:02.734Z",
+  "generatedAt": "2026-12-27T04:15:47.468Z",
   "feedCount": 51,
-  "articleCount": 482,
+  "articleCount": 485,
   "successFeeds": 50,
   "failedFeeds": 1,
   "articles": [
@@ -18,7 +18,23 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.445Z",
+      "fetchedAt": "2026-12-27T04:14:08.172Z",
+      "sponsored": true
+    },
+    {
+      "id": "af9ca7a55eaa",
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "AI",
+      "publishedAt": "2026-12-27T02:48:26.000Z",
+      "summary": "AI can identify smells with ~50USD equipment, and there are established odor-classification systems such as the odor wheel and odor taxonomy. A device like the Bosch BME688 + ESP32, which can detect particles in the environment and identify their composition and function, can be reprogrammed to do multiple tuned sensors for each category.",
+      "summaryType": "ai",
+      "image": null,
+      "fallbackImage": "/assets/fallbacks/ai.svg",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -34,7 +50,39 @@
       "image": "https://daringfireball.net/graphics/df-wide-card.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.666Z",
+      "fetchedAt": "2026-12-27T04:14:08.467Z",
+      "sponsored": true
+    },
+    {
+      "id": "26288f9d9619",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "General",
+      "publishedAt": "2026-12-27T02:35:48.000Z",
+      "summary": "The Waveshare ESP32-S3-Touch-AMOLED-1.75 board is being used to create a car gauge that reads live engine data and an offline map on a round screen beside the air vent. The gauge uses a Bluetooth LE OBD adapter to connect to a car's onboard computer, and an Android app adds the position and next turn from Google Maps. The board also reads pressure data from an accelerometer and displays it on the screen.",
+      "summaryType": "ai",
+      "image": "https://opengraph.githubassets.com/5a95d0578192520ff103080c57ce09500d7d67e9aa1caf5ad414e9c1f7f92363/zhengnanli/round-gauge",
+      "fallbackImage": "/assets/fallbacks/general.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
+      "sponsored": true
+    },
+    {
+      "id": "8c13ed7382b1",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "Security",
+      "publishedAt": "2026-12-27T02:28:47.000Z",
+      "summary": "A new Python script has been released that categorizes a US bank, credit card, PayPal, Stripe, or Square CSV export into 2026 IRS Schedule C categories, and flags anything it is not sure about as Needs Review. This script uses the Python standard library and does not require any external dependencies, making it a free starter for tax preparers. It also handles up to 2,500 rows with 67 editable keyword rules, a Schedule C summary, and a monthly breakdown, with no macros.",
+      "summaryType": "ai",
+      "image": "https://opengraph.githubassets.com/18a0f69e39f644e0ea3bab3ca645b4d52c7b03ed315b8f855d9f06cdc86b6926/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "fallbackImage": "/assets/fallbacks/security.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -50,7 +98,7 @@
       "image": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.574Z",
+      "fetchedAt": "2026-12-27T04:14:08.331Z",
       "sponsored": true
     },
     {
@@ -66,7 +114,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -82,7 +130,7 @@
       "image": "http://www.techmeme.com/261226/i10.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.396Z",
       "sponsored": true
     },
     {
@@ -98,7 +146,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -114,7 +162,7 @@
       "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.331Z",
       "sponsored": true
     },
     {
@@ -130,7 +178,7 @@
       "image": "https://res.infoq.com/news/2026/12/types-make-agents-no-better/en/headerimage/generatedHeaderImage-1798329026199.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.984Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -146,7 +194,7 @@
       "image": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.331Z",
       "sponsored": true
     },
     {
@@ -162,7 +210,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/Gj6FC8sbfFe3MUp4FZwMJ5-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.679Z",
+      "fetchedAt": "2026-12-27T04:14:08.444Z",
       "sponsored": true
     },
     {
@@ -178,7 +226,7 @@
       "image": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.331Z",
       "sponsored": true
     },
     {
@@ -194,7 +242,7 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.445Z",
+      "fetchedAt": "2026-12-27T04:14:08.172Z",
       "sponsored": true
     },
     {
@@ -210,7 +258,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LLSHnxRutjWsWHLBTofD7H-1920-80.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.679Z",
+      "fetchedAt": "2026-12-27T04:14:08.444Z",
       "sponsored": true
     },
     {
@@ -226,7 +274,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/cGKCrkopujwkK383Qqn8RH-1920-80.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.680Z",
+      "fetchedAt": "2026-12-27T04:14:08.444Z",
       "sponsored": true
     },
     {
@@ -242,7 +290,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/4BGCvXN9fdFwrXbrXme8LH-1920-80.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.680Z",
+      "fetchedAt": "2026-12-27T04:14:08.445Z",
       "sponsored": true
     },
     {
@@ -258,7 +306,7 @@
       "image": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -274,7 +322,7 @@
       "image": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -290,7 +338,7 @@
       "image": "https://compote.slate.com/images/b3189313-5bf1-451c-b537-6e1d3c0a444c.jpeg?crop&",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -303,10 +351,10 @@
       "publishedAt": "2026-12-26T23:11:06.000Z",
       "summary": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://www.phoronix.net/image.php?id=2026&image=linux_75_wq",
       "fallbackImage": "/assets/fallbacks/devops.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -322,7 +370,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ix4WpoUrPQ2eTjxzEFbF7m-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.680Z",
+      "fetchedAt": "2026-12-27T04:14:08.445Z",
       "sponsored": true
     },
     {
@@ -338,7 +386,7 @@
       "image": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -354,7 +402,7 @@
       "image": "https://doughellmann.com/images/sphinxcontrib-spelling.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.803Z",
+      "fetchedAt": "2026-12-27T04:14:07.570Z",
       "sponsored": true
     },
     {
@@ -370,7 +418,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -386,7 +434,7 @@
       "image": "https://www.engadget.com/img/gallery/apple-will-let-you-customize-its-products-heres-how-to-do-it/l-intro-1797601947.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -402,7 +450,7 @@
       "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -418,7 +466,7 @@
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.659Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -434,7 +482,7 @@
       "image": "https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -450,7 +498,7 @@
       "image": "https://www.engadget.com/img/gallery/5-of-the-most-valuable-vintage-gadgets-ever-sold/l-intro-1797610780.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -466,7 +514,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/15721ae8ddcae4ca3f59bc902868a269-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.680Z",
+      "fetchedAt": "2026-12-27T04:14:08.445Z",
       "sponsored": true
     },
     {
@@ -482,7 +530,7 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.445Z",
+      "fetchedAt": "2026-12-27T04:14:08.172Z",
       "sponsored": true
     },
     {
@@ -498,7 +546,7 @@
       "image": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -514,7 +562,7 @@
       "image": "https://www.engadget.com/img/gallery/what-is-the-most-powerful-handheld-pc-in-2026/l-intro-1797028562.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.332Z",
       "sponsored": true
     },
     {
@@ -530,7 +578,7 @@
       "image": "https://ukpirateradio.co.uk/static/share.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -546,7 +594,7 @@
       "image": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.333Z",
       "sponsored": true
     },
     {
@@ -562,7 +610,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -578,7 +626,7 @@
       "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.575Z",
+      "fetchedAt": "2026-12-27T04:14:08.333Z",
       "sponsored": true
     },
     {
@@ -594,7 +642,23 @@
       "image": "http://www.techmeme.com/261226/i9.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.396Z",
+      "sponsored": true
+    },
+    {
+      "id": "dc29c70000d5",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "General",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
+      "summary": "A new algorithm has been presented that allows filling arbitrary shapes with non-overlapping procedural floral patterns, which can be applied to typography. The technique, inspired by natural patterns such as foliage and ornamental designs, involves generating random points and computing a Voronoi diagram to define the boundaries of ornamental elements. However, the algorithm must be modified to accommodate the need for vines to connect leaves and flowers without overlapping, and to account for unevenly spaced Voronoi corners.",
+      "summaryType": "ai",
+      "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+      "fallbackImage": "/assets/fallbacks/general.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -610,23 +674,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ZvPe7dGqHybHKGoQvY5AyP-1920-80.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.680Z",
-      "sponsored": true
-    },
-    {
-      "id": "dc29c70000d5",
-      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "source": "Lobsters",
-      "sourceId": "lobsters",
-      "category": "General",
-      "publishedAt": "2026-12-26T19:56:57.000Z",
-      "summary": "A new algorithm has been presented that allows filling arbitrary shapes with non-overlapping procedural floral patterns, which can be applied to various fields such as typography. The algorithm generates a distribution of random points, computes the Voronoi diagram of these points, and then uses this information to place ornamental elements such as leaves and flowers. However, the algorithm also faces challenges such as connecting leaves and flowers with vines or stems without overlapping, and uneven spacing of Voronoi corners can produce unnatural results.",
-      "summaryType": "ai",
-      "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
-      "fallbackImage": "/assets/fallbacks/general.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:08.445Z",
       "sponsored": true
     },
     {
@@ -642,7 +690,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=ntfs_new",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -658,7 +706,7 @@
       "image": "https://stevekrouse.com/images/fabric-preview.png",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -674,7 +722,7 @@
       "image": "https://storage.ghost.io/c/59/cf/59cfc607-b1ff-45a1-b644-37fe5a6bf7b1/content/images/size/w1200/2026/11/duo-render-wide-sdr.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.666Z",
+      "fetchedAt": "2026-12-27T04:14:08.467Z",
       "sponsored": true
     },
     {
@@ -690,7 +738,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/4skGaAunr5obP5P8BKCNTa-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.680Z",
+      "fetchedAt": "2026-12-27T04:14:08.445Z",
       "sponsored": true
     },
     {
@@ -706,7 +754,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/g8hNiQEXyv4TQWr9xV2rNF-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.681Z",
+      "fetchedAt": "2026-12-27T04:14:08.445Z",
       "sponsored": true
     },
     {
@@ -722,7 +770,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/B9XNGCRYNHKJzN5zVfTMje-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.681Z",
+      "fetchedAt": "2026-12-27T04:14:08.446Z",
       "sponsored": true
     },
     {
@@ -738,7 +786,7 @@
       "image": "http://www.techmeme.com/261226/i8.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.396Z",
       "sponsored": true
     },
     {
@@ -754,23 +802,7 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.445Z",
-      "sponsored": true
-    },
-    {
-      "id": "b3e56ac0fd00",
-      "title": "Just got a new iPad? Here are 5 things to do first",
-      "link": "https://www.techradar.com/tablets/ipad/just-got-a-new-ipad-here-are-5-things-to-do-first-to-make-it-even-better",
-      "source": "TechRadar",
-      "sourceId": "techradar",
-      "category": "General",
-      "publishedAt": "2026-12-26T18:00:00.000Z",
-      "summary": "The iPad is an iconic device — there's no question about that. It created the tablet category as we know it, and has become a staple gadget for many. Some iPad models are fantastic for getting work done, even if it's jus…",
-      "summaryType": "snippet",
-      "image": "https://cdn.mos.cms.futurecdn.net/g3xk48A3QSX8QoTXdAu5Vo-1920-80.jpg",
-      "fallbackImage": "/assets/fallbacks/general.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.681Z",
+      "fetchedAt": "2026-12-27T04:14:08.172Z",
       "sponsored": true
     },
     {
@@ -786,23 +818,23 @@
       "image": "https://cdn.mos.cms.futurecdn.net/tbMB7pS3kH6T6Q2PD7pxtP-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.681Z",
+      "fetchedAt": "2026-12-27T04:14:08.446Z",
       "sponsored": true
     },
     {
-      "id": "f97e61c545ad",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "Hacker News",
-      "sourceId": "hacker-news",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T17:35:31.000Z",
-      "summary": "Proxmox's Proxmox VE console flaw lets a user with access to one container run commands as root on the host by exploiting an integer overflow in the spiceterm terminal emulator. The flaw, CVE-2026-157312, was fixed in spiceterm 3.4.3 and vncterm 1.9.3, which also addressed five other vulnerabilities in the SPICE and noVNC consoles.",
-      "summaryType": "ai",
-      "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
-      "fallbackImage": "/assets/fallbacks/devops.svg",
+      "id": "b3e56ac0fd00",
+      "title": "Just got a new iPad? Here are 5 things to do first",
+      "link": "https://www.techradar.com/tablets/ipad/just-got-a-new-ipad-here-are-5-things-to-do-first-to-make-it-even-better",
+      "source": "TechRadar",
+      "sourceId": "techradar",
+      "category": "General",
+      "publishedAt": "2026-12-26T18:00:00.000Z",
+      "summary": "The iPad is an iconic device — there's no question about that. It created the tablet category as we know it, and has become a staple gadget for many. Some iPad models are fantastic for getting work done, even if it's jus…",
+      "summaryType": "snippet",
+      "image": "https://cdn.mos.cms.futurecdn.net/g3xk48A3QSX8QoTXdAu5Vo-1920-80.jpg",
+      "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:08.446Z",
       "sponsored": true
     },
     {
@@ -818,7 +850,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/Wkg8mr9zwNsizKwJ4UWDTR-1920-80.webp",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.681Z",
+      "fetchedAt": "2026-12-27T04:14:08.447Z",
       "sponsored": true
     },
     {
@@ -834,7 +866,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/Qbu4dJk6xxcdT3HxWVtzmf-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.682Z",
+      "fetchedAt": "2026-12-27T04:14:08.447Z",
       "sponsored": true
     },
     {
@@ -850,7 +882,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.059Z",
       "sponsored": true
     },
     {
@@ -866,7 +898,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -882,7 +914,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/dF6u7F8e28GQTV2TyRPtYb-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.682Z",
+      "fetchedAt": "2026-12-27T04:14:08.447Z",
       "sponsored": true
     },
     {
@@ -898,23 +930,7 @@
       "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.659Z",
-      "sponsored": true
-    },
-    {
-      "id": "f6b7e9835cfb",
-      "title": "How BART Works",
-      "link": "https://gaissmai.github.io/bart/",
-      "source": "Hacker News",
-      "sourceId": "hacker-news",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T16:00:24.000Z",
-      "summary": "BART is a Go package for IP routing tables that stores millions of CIDR prefixes and finds the most specific prefix that contains an IP address in 10 to 40 nanoseconds. It balances speed and memory by using a balanced data structure, which achieves very good speed with very little memory, about 19 to 29 bytes per IPv4 prefix.",
-      "summaryType": "ai",
-      "image": null,
-      "fallbackImage": "/assets/fallbacks/devops.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -930,7 +946,7 @@
       "image": "http://www.techmeme.com/261226/i7.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.396Z",
       "sponsored": true
     },
     {
@@ -946,7 +962,7 @@
       "image": "https://moonotype.jross.dev/og.png",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -962,7 +978,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -978,7 +994,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -994,7 +1010,7 @@
       "image": "https://nick-black.com/dankwiki/resources/assets/orca.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1010,7 +1026,7 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.445Z",
+      "fetchedAt": "2026-12-27T04:14:08.173Z",
       "sponsored": true
     },
     {
@@ -1026,7 +1042,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -1042,7 +1058,23 @@
       "image": "https://www.phoronix.net/image.php?id=omarchy-snapdragon-x2&image=omarchy_snapdragon_1",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
+      "sponsored": true
+    },
+    {
+      "id": "f6b7e9835cfb",
+      "title": "How BART works",
+      "link": "https://gaissmai.github.io/bart/",
+      "source": "Lobsters",
+      "sourceId": "lobsters",
+      "category": "DevOps",
+      "publishedAt": "2026-12-26T14:38:31.000Z",
+      "summary": "BART (Balanced Routing Tables) is a Go package for IP routing tables that stores millions of CIDR prefixes and finds the most specific prefix that contains an IP address in 10 to 40 nanoseconds. It achieves this by using a balanced data structure that strikes a balance between speed and memory, aiming for 19 to 29 bytes per IPv4 prefix. The package is designed to be efficient and scalable, making it suitable for large-scale network routing.",
+      "summaryType": "ai",
+      "image": null,
+      "fallbackImage": "/assets/fallbacks/devops.svg",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1058,7 +1090,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -1074,23 +1106,23 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.332Z",
+      "fetchedAt": "2026-12-27T04:14:07.383Z",
       "sponsored": true
     },
     {
       "id": "0e34bc7fc1b2",
       "title": "Publishing Git repos with a static site generator",
       "link": "https://alexwlchan.net/2026/static-git/",
-      "source": "Hacker News",
-      "sourceId": "hacker-news",
+      "source": "Lobsters",
+      "sourceId": "lobsters",
       "category": "General",
-      "publishedAt": "2026-12-26T13:31:03.000Z",
+      "publishedAt": "2026-12-26T13:41:39.000Z",
       "summary": "Publishing Git repos with a static site generator has been a game-changer for the author, allowing them to move away from GitHub and maintain control over their code. By using a static site generator like Stagit, the author can skip the operational burden of extra software and focus on learning more about Git and designing their own pages. This approach has enabled the author to publish their code on a self-hosted domain, such as alexwlchan.net, and share it with the world.",
       "summaryType": "ai",
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1103,10 +1135,10 @@
       "publishedAt": "2026-12-26T13:16:51.000Z",
       "summary": "The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://www.phoronix.net/image.php?id=amd-ryzen-intel-core-linux610&image=linux_cpus_2",
       "fallbackImage": "/assets/fallbacks/general.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1122,7 +1154,7 @@
       "image": "https://no-title.victordomingos.com/images/2026/optimize-images-v2.3.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.803Z",
+      "fetchedAt": "2026-12-27T04:14:07.570Z",
       "sponsored": true
     },
     {
@@ -1138,7 +1170,7 @@
       "image": "http://www.techmeme.com/261226/i6.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.396Z",
       "sponsored": true
     },
     {
@@ -1154,7 +1186,7 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.446Z",
+      "fetchedAt": "2026-12-27T04:14:08.173Z",
       "sponsored": true
     },
     {
@@ -1167,10 +1199,10 @@
       "publishedAt": "2026-12-26T12:00:00.000Z",
       "summary": "In this quiz, you&rsquo;ll test your understanding of What Are Python Asterisk and Slash Special Parameters For? . By working through this quiz, you&rsquo;ll revisit how the bare asterisk and the slash split a function&r…",
       "summaryType": "snippet",
-      "image": "https://files.realpython.com/media/What-Do-the-Bare-Asterisk-and-Slash-Mean-in-a-Function-Definition_Watermarked.f6f8570382de.jpg",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.332Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.383Z",
       "sponsored": true
     },
     {
@@ -1186,7 +1218,7 @@
       "image": "https://files.realpython.com/media/13-Python-Projects-for-Intermediate-Developers_Watermarked.bb98d44bdb10.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.332Z",
+      "fetchedAt": "2026-12-27T04:14:07.383Z",
       "sponsored": true
     },
     {
@@ -1202,7 +1234,7 @@
       "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1218,7 +1250,7 @@
       "image": "https://10-411.com/social-card.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1234,7 +1266,7 @@
       "image": "https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1250,7 +1282,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=aco_gfx13",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1266,7 +1298,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=hid_lightspeed",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1282,7 +1314,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=driver_override",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1298,7 +1330,7 @@
       "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1314,7 +1346,7 @@
       "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1330,7 +1362,7 @@
       "image": "https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1346,7 +1378,7 @@
       "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1362,7 +1394,7 @@
       "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1378,7 +1410,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1394,23 +1426,7 @@
       "image": "https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
-      "sponsored": true
-    },
-    {
-      "id": "cca13ec83181",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "summaryType": "snippet",
-      "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-      "fallbackImage": "/assets/fallbacks/devops.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -1426,7 +1442,23 @@
       "image": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
+      "sponsored": true
+    },
+    {
+      "id": "cca13ec83181",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired",
+      "sourceId": "wired",
+      "category": "DevOps",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "summaryType": "snippet",
+      "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+      "fallbackImage": "/assets/fallbacks/devops.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -1442,7 +1474,7 @@
       "image": "https://coderslegacy.com/wp-content/uploads/2020/04/CodersLegacy1.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -1458,7 +1490,7 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.446Z",
+      "fetchedAt": "2026-12-27T04:14:08.173Z",
       "sponsored": true
     },
     {
@@ -1474,7 +1506,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.244Z",
+      "fetchedAt": "2026-12-27T04:14:07.188Z",
       "sponsored": true
     },
     {
@@ -1490,7 +1522,7 @@
       "image": "https://image.theregister.com/?imageId=5308699&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.540Z",
       "sponsored": true
     },
     {
@@ -1506,7 +1538,7 @@
       "image": "http://www.techmeme.com/261226/i5.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1522,7 +1554,7 @@
       "image": "https://res.infoq.com/news/2026/12/cloudflare-radar-2026/en/headerimage/hCloudflare2026-1798266198109.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -1538,7 +1570,7 @@
       "image": "http://www.techmeme.com/261226/i4.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1554,7 +1586,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.244Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -1570,7 +1602,7 @@
       "image": "http://www.techmeme.com/261226/i3.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1586,7 +1618,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -1602,7 +1634,7 @@
       "image": "http://www.techmeme.com/261226/i2.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1618,7 +1650,7 @@
       "image": "http://www.techmeme.com/261226/i1.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1634,7 +1666,7 @@
       "image": "https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -1650,7 +1682,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1666,7 +1698,7 @@
       "image": "https://freenet.org/images/og-card.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -1682,7 +1714,7 @@
       "image": "http://www.techmeme.com/261225/i16.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1698,7 +1730,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.335Z",
+      "fetchedAt": "2026-12-27T04:14:08.080Z",
       "sponsored": true
     },
     {
@@ -1714,7 +1746,7 @@
       "image": "https://www.phoronix.net/image.php?id=2024&image=radeon_christmas",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1730,7 +1762,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=ae5",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1746,7 +1778,7 @@
       "image": "http://www.techmeme.com/261225/i15.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1762,7 +1794,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -1778,7 +1810,7 @@
       "image": "http://www.techmeme.com/img/pml.png",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1794,7 +1826,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.244Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -1810,7 +1842,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.150Z",
       "sponsored": true
     },
     {
@@ -1826,7 +1858,7 @@
       "image": "http://www.techmeme.com/261225/i13.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.685Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1842,7 +1874,7 @@
       "image": "https://roughlyhere.com/og.png?v=2",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -1858,7 +1890,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=gfxstream_removed",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1874,23 +1906,7 @@
       "image": "http://www.techmeme.com/261225/i12.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.686Z",
-      "sponsored": true
-    },
-    {
-      "id": "8ce81b11be1a",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "link": "https://github.com/bazelbuild/bazel/issues/32824",
-      "source": "Hacker News",
-      "sourceId": "hacker-news",
-      "category": "Java",
-      "publishedAt": "2026-12-25T19:02:26.000Z",
-      "summary": "Project Skymetal is incrementally porting Bazel from Java to Rust, with the goal of achieving 50%+ peak process RSS savings and 25%+ CPU and wall-time reductions on builds where most actions hit the remote cache. The port aims to eliminate the JVM from Bazel completely, retaining only a thin Java shell to minimize startup latency, 150-300 MB of metaspace, and operational costs. Rust's deterministic memory reclamation and compile-time thread and memory safety features make it an attractive choice for this incremental migration, allowing for a mostly behavior-preserving port while avoiding significant changes to the Build API or Starlark semantics.",
-      "summaryType": "ai",
-      "image": "https://opengraph.githubassets.com/22a992202df1180f49837452e0bcbae6aca0658ffef604dd99698bf40e76abcf/bazelbuild/bazel/issues/32824",
-      "fallbackImage": "/assets/fallbacks/java.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:09.397Z",
       "sponsored": true
     },
     {
@@ -1906,7 +1922,7 @@
       "image": "https://www.phoronix.net/image.php?id=amd-epyc-9006-7601&image=amd_epyc_naples_venice_5",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -1922,7 +1938,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.244Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -1938,7 +1954,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -1954,7 +1970,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -1970,7 +1986,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -1986,7 +2002,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -2002,7 +2018,7 @@
       "image": "https://www.phoronix.net/image.php?id=framework-desktop-linux&image=framework_desktop_10",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -2018,7 +2034,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -2034,7 +2050,7 @@
       "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -2050,7 +2066,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z"
+      "fetchedAt": "2026-12-27T04:14:07.621Z"
     },
     {
       "id": "61a7f0809a88",
@@ -2062,10 +2078,10 @@
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "summary": "Most modern web applications are powered by a REST API under the hood. That way, developers can separate JavaScript front-end code from the back-end logic that a web framework like Flask provides. Following this step-by-…",
       "summaryType": "snippet",
-      "image": "https://files.realpython.com/media/Build-a-Frontend-for-a-REST-API_Watermarked.04a2d8050465.jpg",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.332Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.383Z",
       "sponsored": true
     },
     {
@@ -2078,10 +2094,10 @@
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "summary": "If you’ve ever thought about refactoring your Django app , then you might have found yourself needing to move a Django model around. There are several ways to move a Django model from one app to another using Django migr…",
       "summaryType": "snippet",
-      "image": "https://files.realpython.com/media/How-to-Move-a-Django-Model-to-Another-App_Watermarked.e4c6e24c8871.jpg",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.332Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.383Z",
       "sponsored": true
     },
     {
@@ -2094,10 +2110,10 @@
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "summary": "Sorting is a basic building block that many other algorithms are built upon. It’s related to several exciting ideas that you’ll see throughout your programming career. Understanding how sorting algorithms in Python work …",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://files.realpython.com/media/Sorting-Algorithms-in-Python-Merge-Sort-vs-Bubble-Sort_Watermarked.5c97ff618265.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.332Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:07.383Z",
       "sponsored": true
     },
     {
@@ -2113,7 +2129,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.333Z",
+      "fetchedAt": "2026-12-27T04:14:07.384Z",
       "sponsored": true
     },
     {
@@ -2126,10 +2142,10 @@
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "summary": "The Python standard library ships with a testing framework named unittest , which you can use to write automated tests for your code. The unittest package has an object-oriented approach where test cases derive from a ba…",
       "summaryType": "snippet",
-      "image": "https://files.realpython.com/media/Python-unittest_Watermarked.f6549bba7422.jpg",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.333Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.384Z",
       "sponsored": true
     },
     {
@@ -2142,10 +2158,10 @@
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "summary": "Real Python AI News · Weekly edition · The week of December 19–25, 2026 Stop Falling Behind on AI. Catch Up in Five Minutes. New models, new prices, new agent tools, all the time. Our new AI newsletter gives you the hand…",
       "summaryType": "snippet",
-      "image": "https://files.realpython.com/media/ai-weekly-roundup-lavender.c47a30f1f24f.png",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.333Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.385Z",
       "sponsored": true
     },
     {
@@ -2158,10 +2174,10 @@
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "summary": "You’ll often need to format and round a Python float to display the results of your calculations neatly within strings. In earlier versions of Python, this was a messy thing to do because you needed to round your numbers…",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://files.realpython.com/media/How-to-Display-a-Fixed-Amount-of-Digits-in-a-String_Watermarked.9c8579fa6ac2.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.333Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:07.385Z",
       "sponsored": true
     },
     {
@@ -2177,7 +2193,7 @@
       "image": "https://files.realpython.com/media/How-to-Implement-A-Queue-in-Python_Watermarked.993460fe2ffc.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.334Z",
+      "fetchedAt": "2026-12-27T04:14:07.386Z",
       "sponsored": true
     },
     {
@@ -2193,7 +2209,7 @@
       "image": "https://files.realpython.com/media/Python-Magic-Methods_Watermarked.a69c3876000a.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.334Z",
+      "fetchedAt": "2026-12-27T04:14:07.386Z",
       "sponsored": true
     },
     {
@@ -2209,7 +2225,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=ruby_41",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -2225,7 +2241,7 @@
       "image": "https://www.phoronix.net/image.php?id=2026&image=intel_tdx",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.460Z",
+      "fetchedAt": "2026-12-27T04:14:08.221Z",
       "sponsored": true
     },
     {
@@ -2241,7 +2257,7 @@
       "image": "https://files.realpython.com/media/Python-Magic-Methods_Watermarked.a69c3876000a.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.334Z",
+      "fetchedAt": "2026-12-27T04:14:07.387Z",
       "sponsored": true
     },
     {
@@ -2257,7 +2273,7 @@
       "image": "https://files.realpython.com/media/Python-Bindings-Overview_Watermarked.d6645cf64bca.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.334Z",
+      "fetchedAt": "2026-12-27T04:14:07.387Z",
       "sponsored": true
     },
     {
@@ -2273,7 +2289,7 @@
       "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -2289,7 +2305,7 @@
       "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -2305,7 +2321,7 @@
       "image": "https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/card_header_image/twitterCard-1795610109924.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -2321,7 +2337,7 @@
       "image": "https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/card_header_image/twitterCard-1795610109924.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -2337,7 +2353,7 @@
       "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -2353,7 +2369,7 @@
       "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -2369,7 +2385,7 @@
       "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -2385,7 +2401,7 @@
       "image": "https://isc.sans.edu/diaryimages/images/2026-12-25_10-22-25.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.405Z",
       "sponsored": true
     },
     {
@@ -2401,7 +2417,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -2417,7 +2433,7 @@
       "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.396Z",
+      "fetchedAt": "2026-12-27T04:14:08.139Z",
       "sponsored": true
     },
     {
@@ -2433,7 +2449,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.189Z",
       "sponsored": true
     },
     {
@@ -2449,7 +2465,7 @@
       "image": "https://ratspace.io/assets/ratspace-social.png",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -2465,7 +2481,7 @@
       "image": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/2026-12-12-wifi-lab1-featured_hu_4bf6fb9f25149084.jpeg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.945Z",
+      "fetchedAt": "2026-12-27T04:14:06.974Z",
       "sponsored": true
     },
     {
@@ -2481,7 +2497,7 @@
       "image": "https://image.theregister.com/?imageId=5316966&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.540Z",
       "sponsored": true
     },
     {
@@ -2497,7 +2513,7 @@
       "image": "https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -2513,7 +2529,7 @@
       "image": "https://lernerpython.com/wp-content/uploads/2026/12/2026-12-25.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -2529,7 +2545,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -2545,7 +2561,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -2561,7 +2577,7 @@
       "image": "https://res.infoq.com/news/2026/12/java-parquet-writer/en/card_header_image/generatedCard-1798178318507.jpg",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.858Z",
+      "fetchedAt": "2026-12-27T04:14:07.937Z",
       "sponsored": true
     },
     {
@@ -2577,7 +2593,7 @@
       "image": "https://res.infoq.com/news/2026/12/java-parquet-writer/en/card_header_image/generatedCard-1798178318507.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -2593,7 +2609,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -2609,7 +2625,7 @@
       "image": "https://spring.io/img/og-spring.png",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.624Z",
+      "fetchedAt": "2026-12-27T04:14:07.636Z",
       "sponsored": true
     },
     {
@@ -2625,7 +2641,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.335Z",
+      "fetchedAt": "2026-12-27T04:14:08.080Z",
       "sponsored": true
     },
     {
@@ -2641,7 +2657,7 @@
       "image": "https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -2657,7 +2673,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -2673,7 +2689,7 @@
       "image": "https://image.theregister.com/?imageId=5284570&width=800",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z"
+      "fetchedAt": "2026-12-27T04:14:08.540Z"
     },
     {
       "id": "f6323eec350d",
@@ -2688,7 +2704,7 @@
       "image": "https://image.theregister.com/?imageId=254465&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.540Z",
       "sponsored": true
     },
     {
@@ -2704,7 +2720,7 @@
       "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=2000&height=1500&coordinates=0%2C0%2C0%2C0",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.042Z",
+      "fetchedAt": "2026-12-27T04:14:07.351Z",
       "sponsored": true
     },
     {
@@ -2720,7 +2736,7 @@
       "image": "https://image.theregister.com/?imageId=1685686&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.540Z",
       "sponsored": true
     },
     {
@@ -2736,7 +2752,7 @@
       "image": "https://image.theregister.com/?imageId=5274310&width=800",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -2752,7 +2768,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.264Z",
+      "fetchedAt": "2026-12-27T04:14:07.216Z",
       "sponsored": true
     },
     {
@@ -2768,7 +2784,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.335Z",
+      "fetchedAt": "2026-12-27T04:14:08.080Z",
       "sponsored": true
     },
     {
@@ -2784,7 +2800,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -2800,7 +2816,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -2816,7 +2832,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.666Z",
+      "fetchedAt": "2026-12-27T04:14:08.467Z",
       "sponsored": true
     },
     {
@@ -2832,7 +2848,7 @@
       "image": "https://image.theregister.com/?imageId=5318414&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -2848,7 +2864,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/IMG_3203.jpeg?w=300",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.335Z",
+      "fetchedAt": "2026-12-27T04:14:08.080Z",
       "sponsored": true
     },
     {
@@ -2864,7 +2880,7 @@
       "image": "https://image.theregister.com/?imageId=5318393&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -2880,7 +2896,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -2896,7 +2912,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -2912,7 +2928,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -2928,7 +2944,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -2944,7 +2960,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z"
+      "fetchedAt": "2026-12-27T04:14:07.621Z"
     },
     {
       "id": "0bdc250ceaea",
@@ -2959,7 +2975,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -2975,7 +2991,7 @@
       "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=2000&height=1500&coordinates=341%2C0%2C341%2C0",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.043Z",
+      "fetchedAt": "2026-12-27T04:14:07.352Z",
       "sponsored": true
     },
     {
@@ -2991,7 +3007,7 @@
       "image": "https://image.theregister.com/?imageId=5318327&width=800",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.033Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -3007,7 +3023,7 @@
       "image": "https://image.theregister.com/?imageId=5318396&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.034Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -3023,7 +3039,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.335Z",
+      "fetchedAt": "2026-12-27T04:14:08.080Z",
       "sponsored": true
     },
     {
@@ -3039,7 +3055,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3055,7 +3071,7 @@
       "image": "https://image.theregister.com/?imageId=5316892&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.034Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -3071,7 +3087,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.336Z",
+      "fetchedAt": "2026-12-27T04:14:08.082Z",
       "sponsored": true
     },
     {
@@ -3087,7 +3103,23 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.150Z",
+      "sponsored": true
+    },
+    {
+      "id": "4de1dfe41522",
+      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+      "link": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "General",
+      "publishedAt": "2026-12-24T12:03:17.000Z",
+      "summary": "Kioxia has developed a firmware-based solution for recovering data from solid-state drive (SSD) devices that have suffered radiation errors in orbit. The technology allows for the recovery of data from damaged SSDs, which can be used to restore mission-critical data. The development of this technology is significant for space agencies and organizations that rely on data recovery from orbiting SSDs. The ability to recover data from damaged SSDs can be crucial for maintaining mission success.",
+      "summaryType": "ai",
+      "image": null,
+      "fallbackImage": "/assets/fallbacks/general.svg",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:06.937Z",
       "sponsored": true
     },
     {
@@ -3103,7 +3135,7 @@
       "image": "https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -3119,7 +3151,7 @@
       "image": "https://files.realpython.com/media/python-beginner-tips.50f5f0c4e739.jpg",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.334Z",
+      "fetchedAt": "2026-12-27T04:14:07.387Z",
       "sponsored": true
     },
     {
@@ -3135,7 +3167,7 @@
       "image": "https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -3151,7 +3183,7 @@
       "image": "https://image.theregister.com/?imageId=252933&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.034Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -3167,7 +3199,7 @@
       "image": "https://res.infoq.com/articles/architecture-trends-2026/en/headerimage/architecture-design-graph-2026-1797936302627.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -3183,7 +3215,7 @@
       "image": "https://res.infoq.com/articles/architecture-trends-2026/en/headerimage/architecture-design-graph-2026-1797936302627.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -3199,7 +3231,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3215,7 +3247,7 @@
       "image": "https://image.theregister.com/?imageId=5317688&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.034Z",
+      "fetchedAt": "2026-12-27T04:14:08.541Z",
       "sponsored": true
     },
     {
@@ -3231,7 +3263,7 @@
       "image": "https://image.theregister.com/?imageId=5317857&width=800",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.034Z",
+      "fetchedAt": "2026-12-27T04:14:08.542Z",
       "sponsored": true
     },
     {
@@ -3247,7 +3279,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3263,7 +3295,7 @@
       "image": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -3279,7 +3311,7 @@
       "image": "https://image.theregister.com/?imageId=5317370&width=800",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:41.034Z",
+      "fetchedAt": "2026-12-27T04:14:08.542Z",
       "sponsored": true
     },
     {
@@ -3295,7 +3327,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.245Z",
+      "fetchedAt": "2026-12-27T04:14:07.190Z",
       "sponsored": true
     },
     {
@@ -3311,23 +3343,7 @@
       "image": "https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg",
       "fallbackImage": "/assets/fallbacks/devops.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.985Z",
-      "sponsored": true
-    },
-    {
-      "id": "be3dfdf67ff3",
-      "title": "We Built the Saturn V",
-      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "source": "Hacker News",
-      "sourceId": "hacker-news",
-      "category": "DevOps",
-      "publishedAt": "2026-12-24T02:53:05.000Z",
-      "summary": "The Saturn V rocket, a behemoth of a spacecraft, was the brainchild of NASA's engineers who successfully designed and built the massive rocket that took astronauts to the moon in 1969. The Saturn V's core technology was based on the use of liquid-fueled rocket engines, which provided the necessary thrust to propel the spacecraft into space. The Saturn V's success paved the way for future space exploration missions, including those that landed humans on the moon and sent them to Mars. The Saturn V's legacy continues to inspire engineers and scientists today.",
-      "summaryType": "ai",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/W7UaXB6h4RrRPY8k1ZYAoLcDpo0=/fit-in/1600x0/filters:focal(1638x2756:1639x2757)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/08/62/0862a808-d3dc-446f-96e4-f950e7496571/09d_on2017_opener_saturnv3s71-17620_orig_live.jpg",
-      "fallbackImage": "/assets/fallbacks/devops.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.660Z",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -3343,7 +3359,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -3359,7 +3375,7 @@
       "image": "https://spring.io/img/og-spring.png",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.624Z",
+      "fetchedAt": "2026-12-27T04:14:07.636Z",
       "sponsored": true
     },
     {
@@ -3375,7 +3391,23 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.698Z",
+      "fetchedAt": "2026-12-27T04:14:07.649Z",
+      "sponsored": true
+    },
+    {
+      "id": "b53fef626f03",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "category": "DevOps",
+      "publishedAt": "2026-12-23T23:25:53.000Z",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri…",
+      "summaryType": "snippet",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&",
+      "fallbackImage": "/assets/fallbacks/devops.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:08.080Z",
       "sponsored": true
     },
     {
@@ -3391,7 +3423,23 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z",
+      "fetchedAt": "2026-12-27T04:14:08.182Z",
+      "sponsored": true
+    },
+    {
+      "id": "216aba138742",
+      "title": "QCon AI NY 2026: from One Agent to a Software Factory: Scaling AI Coding Agents across Your Org",
+      "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "category": "DevOps",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codeba…",
+      "summaryType": "snippet",
+      "image": "https://res.infoq.com/news/2026/12/databricks-software-factory/en/headerimage/header-1797977264978.jpeg",
+      "fallbackImage": "/assets/fallbacks/devops.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-27T04:14:07.175Z",
       "sponsored": true
     },
     {
@@ -3407,7 +3455,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1777-featured-image-1121x630.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.079Z",
+      "fetchedAt": "2026-12-27T04:14:07.927Z",
       "sponsored": true
     },
     {
@@ -3423,7 +3471,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3439,7 +3487,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3455,7 +3503,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.298Z",
+      "fetchedAt": "2026-12-27T04:14:08.014Z",
       "sponsored": true
     },
     {
@@ -3471,7 +3519,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3487,7 +3535,7 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3503,7 +3551,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -3519,7 +3567,7 @@
       "image": "https://substackcdn.com/image/fetch/$s_!GI07!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29a5d392-d900-4313-92bd-04db1a6072a6_1254x1254.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -3535,7 +3583,7 @@
       "image": "https://doughellmann.com/images/sphinxcontrib-datatemplates.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -3548,10 +3596,10 @@
       "publishedAt": "2026-12-23T15:00:10.000Z",
       "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
       "summaryType": "snippet",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3567,7 +3615,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.264Z",
+      "fetchedAt": "2026-12-27T04:14:07.216Z",
       "sponsored": true
     },
     {
@@ -3583,7 +3631,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -3599,7 +3647,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -3615,7 +3663,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z"
+      "fetchedAt": "2026-12-27T04:14:07.621Z"
     },
     {
       "id": "979d98b45b5a",
@@ -3630,7 +3678,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.771Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -3646,7 +3694,7 @@
       "image": "https://spectrum.ieee.org/media-library/a-metal-assembly-containing-a-cylindrical-object-is-connected-to-multiple-wiring-harnesses-and-emits-a-faint-plume-of-bluish-lig.jpg?id=68908748&width=2000&height=1500&coordinates=0%2C0%2C0%2C1",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.043Z",
+      "fetchedAt": "2026-12-27T04:14:07.353Z",
       "sponsored": true
     },
     {
@@ -3662,7 +3710,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.090Z",
+      "fetchedAt": "2026-12-27T04:14:07.060Z",
       "sponsored": true
     },
     {
@@ -3678,7 +3726,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.150Z",
       "sponsored": true
     },
     {
@@ -3694,7 +3742,7 @@
       "image": "https://res.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/en/card_header_image/twitterCard-1795610013967.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -3710,7 +3758,7 @@
       "image": "https://isc.sans.edu/diaryimages/images/2026-12-22_12-18-08.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.405Z",
       "sponsored": true
     },
     {
@@ -3726,7 +3774,7 @@
       "image": "https://lernerpython.com/wp-content/uploads/2026/12/2026-12-23.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -3742,7 +3790,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.830Z",
+      "fetchedAt": "2026-12-27T04:14:07.829Z",
       "sponsored": true
     },
     {
@@ -3758,7 +3806,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.405Z",
       "sponsored": true
     },
     {
@@ -3774,7 +3822,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22411343/Screenshot__259_.png?w=300",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.336Z",
+      "fetchedAt": "2026-12-27T04:14:08.082Z",
       "sponsored": true
     },
     {
@@ -3790,7 +3838,7 @@
       "image": "https://video.bsky.app/watch/did%3Aplc%3A4llrhdclvdlmmynkwsmg5tdc/bafkreiaugya64epcl3mkyt47dq4i5z7pee6czxklmdmlrkshtykq5diyk4/thumbnail.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.666Z",
+      "fetchedAt": "2026-12-27T04:14:08.467Z",
       "sponsored": true
     },
     {
@@ -3803,10 +3851,10 @@
       "publishedAt": "2026-12-22T23:00:00.000Z",
       "summary": "Two years on the DSF board, a new term ahead, and some thoughts on AI , free software, and the people who make the Django community.",
       "summaryType": "snippet",
-      "image": "https://www.paulox.net/images/derivatives/wide/1050w/PXL_20261216_102157760.webp",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/python.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -3822,7 +3870,7 @@
       "image": "https://cdn-podcast.talkpython.fm/episodes/youtube_image/Te_E7rLYTTg/ai-agents-python-vs.-black-hole-jets.jpg?v=3",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -3838,7 +3886,7 @@
       "image": "https://cdn.pythonbytes.fm/episodes/youtube_image/mNZ7EUiUxCk?v=1",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.571Z",
       "sponsored": true
     },
     {
@@ -3854,7 +3902,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.772Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -3870,7 +3918,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1709-featured-image-1121x630.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.080Z",
+      "fetchedAt": "2026-12-27T04:14:07.927Z",
       "sponsored": true
     },
     {
@@ -3886,7 +3934,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.299Z",
+      "fetchedAt": "2026-12-27T04:14:08.015Z",
       "sponsored": true
     },
     {
@@ -3902,7 +3950,7 @@
       "image": "https://media.djangoproject.com/blog/images/2026/12/2027_DSF_Board_SEgvk4D.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.804Z",
+      "fetchedAt": "2026-12-27T04:14:07.572Z",
       "sponsored": true
     },
     {
@@ -3918,7 +3966,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.264Z",
+      "fetchedAt": "2026-12-27T04:14:07.217Z",
       "sponsored": true
     },
     {
@@ -3934,7 +3982,7 @@
       "image": "https://pycoders.com/issues/766/social.png?v=e386237c032b",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.805Z",
+      "fetchedAt": "2026-12-27T04:14:07.572Z",
       "sponsored": true
     },
     {
@@ -3950,7 +3998,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.299Z",
+      "fetchedAt": "2026-12-27T04:14:08.015Z",
       "sponsored": true
     },
     {
@@ -3966,7 +4014,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.300Z",
+      "fetchedAt": "2026-12-27T04:14:08.016Z",
       "sponsored": true
     },
     {
@@ -3982,7 +4030,7 @@
       "image": "https://doughellmann.com/images/sphinxcontrib-spelling.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.805Z",
+      "fetchedAt": "2026-12-27T04:14:07.572Z",
       "sponsored": true
     },
     {
@@ -3998,7 +4046,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.772Z",
+      "fetchedAt": "2026-12-27T04:14:07.621Z",
       "sponsored": true
     },
     {
@@ -4014,7 +4062,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.655Z",
+      "fetchedAt": "2026-12-27T04:14:08.417Z",
       "sponsored": true
     },
     {
@@ -4030,7 +4078,7 @@
       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/PC-social-BlogSocialShare-1280x720-1.png?jb_social=png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.805Z",
+      "fetchedAt": "2026-12-27T04:14:07.572Z",
       "sponsored": true
     },
     {
@@ -4046,7 +4094,7 @@
       "image": "https://doughellmann.com/images/sphinxcontrib-spelling.png",
       "fallbackImage": "/assets/fallbacks/python.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.805Z",
+      "fetchedAt": "2026-12-27T04:14:07.572Z",
       "sponsored": true
     },
     {
@@ -4062,7 +4110,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_as.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.126Z",
+      "fetchedAt": "2026-12-27T04:14:07.040Z",
       "sponsored": true
     },
     {
@@ -4078,7 +4126,7 @@
       "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=2000&height=1500&coordinates=99%2C0%2C100%2C0",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.044Z",
+      "fetchedAt": "2026-12-27T04:14:07.354Z",
       "sponsored": true
     },
     {
@@ -4094,7 +4142,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.264Z",
+      "fetchedAt": "2026-12-27T04:14:07.217Z",
       "sponsored": true
     },
     {
@@ -4110,7 +4158,7 @@
       "image": "https://res.infoq.com/articles/ai-legacy-system-discovery-ofbiz/en/headerimage/ai-legacy-system-discovery-ofbiz-header-1797590268396.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -4126,7 +4174,7 @@
       "image": "https://isc.sans.edu/diaryimages/images/isc-20261222-1.jpeg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.406Z",
       "sponsored": true
     },
     {
@@ -4142,7 +4190,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.406Z",
       "sponsored": true
     },
     {
@@ -4158,7 +4206,7 @@
       "image": "https://spring.io/img/og-spring.png",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.624Z",
+      "fetchedAt": "2026-12-27T04:14:07.637Z",
       "sponsored": true
     },
     {
@@ -4174,7 +4222,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.637Z",
+      "fetchedAt": "2026-12-27T04:14:07.526Z",
       "sponsored": true
     },
     {
@@ -4190,7 +4238,7 @@
       "image": "https://queue.community/opengraph-image.png?96fa5e0ff6f76c2c",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.666Z",
+      "fetchedAt": "2026-12-27T04:14:08.467Z",
       "sponsored": true
     },
     {
@@ -4206,7 +4254,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/moucka-larsen.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.205Z",
+      "fetchedAt": "2026-12-27T04:14:07.554Z",
       "sponsored": true
     },
     {
@@ -4222,7 +4270,7 @@
       "image": "https://martinfowler.com/fragments/fragments-thumb.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.438Z",
+      "fetchedAt": "2026-12-27T04:14:07.910Z",
       "sponsored": true
     },
     {
@@ -4238,7 +4286,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.215Z",
+      "fetchedAt": "2026-12-27T04:14:08.028Z",
       "sponsored": true
     },
     {
@@ -4254,7 +4302,7 @@
       "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec14-2026/en/headerimage/java-news-roundup-1797877176157.jpeg",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.858Z",
+      "fetchedAt": "2026-12-27T04:14:07.937Z",
       "sponsored": true
     },
     {
@@ -4270,7 +4318,7 @@
       "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.655Z",
+      "fetchedAt": "2026-12-27T04:14:08.418Z",
       "sponsored": true
     },
     {
@@ -4286,7 +4334,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.376Z",
+      "fetchedAt": "2026-12-27T04:14:07.973Z",
       "sponsored": true
     },
     {
@@ -4302,7 +4350,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.278Z",
       "sponsored": true
     },
     {
@@ -4318,7 +4366,7 @@
       "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.655Z",
+      "fetchedAt": "2026-12-27T04:14:08.418Z",
       "sponsored": true
     },
     {
@@ -4334,7 +4382,7 @@
       "image": "https://res.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/en/card_header_image/generatedCard-1795840969689.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -4350,7 +4398,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.300Z",
+      "fetchedAt": "2026-12-27T04:14:08.016Z",
       "sponsored": true
     },
     {
@@ -4366,7 +4414,7 @@
       "image": "https://isc.sans.edu/diaryimages/images/Alain_Jesulus_pic1.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.406Z",
       "sponsored": true
     },
     {
@@ -4382,7 +4430,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.150Z",
       "sponsored": true
     },
     {
@@ -4398,7 +4446,7 @@
       "image": "https://res.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/en/smallimage/infoq-podcast-500-1797585649692.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -4414,7 +4462,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.406Z",
       "sponsored": true
     },
     {
@@ -4430,7 +4478,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*1M8jOLbOfP4tG3IfWwV1GQ.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.215Z",
+      "fetchedAt": "2026-12-27T04:14:08.029Z",
       "sponsored": true
     },
     {
@@ -4446,7 +4494,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.666Z",
+      "fetchedAt": "2026-12-27T04:14:08.467Z",
       "sponsored": true
     },
     {
@@ -4462,7 +4510,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.150Z",
       "sponsored": true
     },
     {
@@ -4478,7 +4526,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.838Z",
       "sponsored": true
     },
     {
@@ -4494,7 +4542,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5051ZK2Z7HG3N0AJFVK868.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.300Z",
+      "fetchedAt": "2026-12-27T04:14:08.016Z",
       "sponsored": true
     },
     {
@@ -4510,7 +4558,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.278Z",
       "sponsored": true
     },
     {
@@ -4526,7 +4574,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.265Z",
+      "fetchedAt": "2026-12-27T04:14:07.218Z",
       "sponsored": true
     },
     {
@@ -4542,7 +4590,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.126Z",
+      "fetchedAt": "2026-12-27T04:14:07.041Z",
       "sponsored": true
     },
     {
@@ -4558,7 +4606,7 @@
       "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.656Z",
+      "fetchedAt": "2026-12-27T04:14:08.419Z",
       "sponsored": true
     },
     {
@@ -4574,7 +4622,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.667Z",
+      "fetchedAt": "2026-12-27T04:14:08.468Z",
       "sponsored": true
     },
     {
@@ -4590,7 +4638,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.150Z",
       "sponsored": true
     },
     {
@@ -4606,7 +4654,7 @@
       "image": "https://res.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/en/card_header_image/twitterCard-1794403627435.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.307Z",
+      "fetchedAt": "2026-12-27T04:14:08.390Z",
       "sponsored": true
     },
     {
@@ -4622,7 +4670,7 @@
       "image": "https://res.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/en/headerimage/header-1797332956006.jpg",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.858Z",
+      "fetchedAt": "2026-12-27T04:14:07.937Z",
       "sponsored": true
     },
     {
@@ -4638,7 +4686,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.406Z",
       "sponsored": true
     },
     {
@@ -4654,7 +4702,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.402Z",
+      "fetchedAt": "2026-12-27T04:14:07.407Z",
       "sponsored": true
     },
     {
@@ -4670,7 +4718,7 @@
       "image": "https://spring.io/img/og-spring.png",
       "fallbackImage": "/assets/fallbacks/java.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.624Z",
+      "fetchedAt": "2026-12-27T04:14:07.637Z",
       "sponsored": true
     },
     {
@@ -4686,7 +4734,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.698Z",
+      "fetchedAt": "2026-12-27T04:14:07.649Z",
       "sponsored": true
     },
     {
@@ -4702,7 +4750,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.260Z",
+      "fetchedAt": "2026-12-27T04:14:08.069Z",
       "sponsored": true
     },
     {
@@ -4718,7 +4766,7 @@
       "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.656Z",
+      "fetchedAt": "2026-12-27T04:14:08.420Z",
       "sponsored": true
     },
     {
@@ -4734,7 +4782,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.265Z",
+      "fetchedAt": "2026-12-27T04:14:07.218Z",
       "sponsored": true
     },
     {
@@ -4750,7 +4798,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.151Z",
       "sponsored": true
     },
     {
@@ -4766,7 +4814,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/16/ARCHBLOG-1707-featured-image-1121x630.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.080Z",
+      "fetchedAt": "2026-12-27T04:14:07.928Z",
       "sponsored": true
     },
     {
@@ -4782,7 +4830,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -4798,7 +4846,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -4814,7 +4862,7 @@
       "image": "https://martinfowler.com/articles/never-send-slides/index/card.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.438Z",
+      "fetchedAt": "2026-12-27T04:14:07.910Z",
       "sponsored": true
     },
     {
@@ -4830,7 +4878,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -4846,7 +4894,7 @@
       "image": "https://isc.sans.edu/diaryimages/images/Mishal_Thomas_pic1.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.403Z",
+      "fetchedAt": "2026-12-27T04:14:07.408Z",
       "sponsored": true
     },
     {
@@ -4862,7 +4910,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Anonymizing-Unstructured-Data-image-2.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.377Z",
+      "fetchedAt": "2026-12-27T04:14:07.975Z",
       "sponsored": true
     },
     {
@@ -4878,7 +4926,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.698Z",
+      "fetchedAt": "2026-12-27T04:14:07.649Z",
       "sponsored": true
     },
     {
@@ -4894,7 +4942,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.013Z",
+      "fetchedAt": "2026-12-27T04:14:07.866Z",
       "sponsored": true
     },
     {
@@ -4910,7 +4958,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.677Z",
+      "fetchedAt": "2026-12-27T04:14:07.531Z",
       "sponsored": true
     },
     {
@@ -4926,7 +4974,7 @@
       "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.657Z",
+      "fetchedAt": "2026-12-27T04:14:08.421Z",
       "sponsored": true
     },
     {
@@ -4942,7 +4990,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -4958,7 +5006,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX5C0TG4M506VGWSYYBA3F.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.300Z",
+      "fetchedAt": "2026-12-27T04:14:08.017Z",
       "sponsored": true
     },
     {
@@ -4974,7 +5022,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.301Z",
+      "fetchedAt": "2026-12-27T04:14:08.018Z",
       "sponsored": true
     },
     {
@@ -4990,7 +5038,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA0830F64FT4GD50V0G3RP2V.01MA0830RK6H82HGS7W3FN2D1E.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.301Z",
+      "fetchedAt": "2026-12-27T04:14:08.018Z",
       "sponsored": true
     },
     {
@@ -5006,7 +5054,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.151Z",
       "sponsored": true
     },
     {
@@ -5022,7 +5070,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.831Z",
+      "fetchedAt": "2026-12-27T04:14:07.829Z",
       "sponsored": true
     },
     {
@@ -5038,7 +5086,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.206Z",
+      "fetchedAt": "2026-12-27T04:14:07.554Z",
       "sponsored": true
     },
     {
@@ -5054,7 +5102,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*Ch6SRq7YTRXlLZ0Jt3sVuw.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.216Z",
+      "fetchedAt": "2026-12-27T04:14:08.029Z",
       "sponsored": true
     },
     {
@@ -5070,7 +5118,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*hHcY9pOYDNEkuLuu11gwRw.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.216Z",
+      "fetchedAt": "2026-12-27T04:14:08.030Z",
       "sponsored": true
     },
     {
@@ -5086,7 +5134,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5102,7 +5150,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5118,7 +5166,7 @@
       "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.657Z",
+      "fetchedAt": "2026-12-27T04:14:08.422Z",
       "sponsored": true
     },
     {
@@ -5134,7 +5182,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5150,7 +5198,7 @@
       "image": "https://martinfowler.com/fragments/fragments-thumb.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.438Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -5166,7 +5214,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5182,7 +5230,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z",
+      "fetchedAt": "2026-12-27T04:14:07.151Z",
       "sponsored": true
     },
     {
@@ -5198,7 +5246,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.638Z",
+      "fetchedAt": "2026-12-27T04:14:07.527Z",
       "sponsored": true
     },
     {
@@ -5214,7 +5262,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.838Z",
       "sponsored": true
     },
     {
@@ -5230,7 +5278,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.265Z",
+      "fetchedAt": "2026-12-27T04:14:07.219Z",
       "sponsored": true
     },
     {
@@ -5246,7 +5294,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBZND6Z7KGMQ6ZZ4FAYXF.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.301Z",
+      "fetchedAt": "2026-12-27T04:14:08.018Z",
       "sponsored": true
     },
     {
@@ -5262,7 +5310,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.236Z"
+      "fetchedAt": "2026-12-27T04:14:07.151Z"
     },
     {
       "id": "aa8926d4d787",
@@ -5277,7 +5325,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/AI-Assisted-Privacy-Testing-Pipeline.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.377Z",
+      "fetchedAt": "2026-12-27T04:14:07.976Z",
       "sponsored": true
     },
     {
@@ -5293,7 +5341,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Batch-to-Streaming-figure-4.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.378Z",
+      "fetchedAt": "2026-12-27T04:14:07.977Z",
       "sponsored": true
     },
     {
@@ -5309,7 +5357,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KRMDEX31ZGY8Q4TSC7V8HR.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.302Z",
+      "fetchedAt": "2026-12-27T04:14:08.019Z",
       "sponsored": true
     },
     {
@@ -5325,7 +5373,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z",
+      "fetchedAt": "2026-12-27T04:14:08.183Z",
       "sponsored": true
     },
     {
@@ -5341,7 +5389,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.013Z",
+      "fetchedAt": "2026-12-27T04:14:07.867Z",
       "sponsored": true
     },
     {
@@ -5357,7 +5405,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.838Z",
       "sponsored": true
     },
     {
@@ -5373,7 +5421,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.216Z",
+      "fetchedAt": "2026-12-27T04:14:08.030Z",
       "sponsored": true
     },
     {
@@ -5389,7 +5437,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.303Z",
+      "fetchedAt": "2026-12-27T04:14:08.020Z",
       "sponsored": true
     },
     {
@@ -5405,7 +5453,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.303Z",
+      "fetchedAt": "2026-12-27T04:14:08.021Z",
       "sponsored": true
     },
     {
@@ -5421,7 +5469,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/smm-enigmoss.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.206Z",
+      "fetchedAt": "2026-12-27T04:14:07.555Z",
       "sponsored": true
     },
     {
@@ -5437,7 +5485,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.261Z",
+      "fetchedAt": "2026-12-27T04:14:08.069Z",
       "sponsored": true
     },
     {
@@ -5453,7 +5501,7 @@
       "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.657Z",
+      "fetchedAt": "2026-12-27T04:14:08.422Z",
       "sponsored": true
     },
     {
@@ -5469,7 +5517,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.839Z",
       "sponsored": true
     },
     {
@@ -5485,7 +5533,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/OHTTP-at-Meta-image2-e1796837295727.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.378Z",
+      "fetchedAt": "2026-12-27T04:14:07.977Z",
       "sponsored": true
     },
     {
@@ -5501,7 +5549,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5517,7 +5565,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5533,7 +5581,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5549,7 +5597,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5565,7 +5613,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.303Z",
+      "fetchedAt": "2026-12-27T04:14:08.021Z",
       "sponsored": true
     },
     {
@@ -5581,7 +5629,7 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BK9H1XS7D0JPHFYMCA8ECB.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.303Z",
+      "fetchedAt": "2026-12-27T04:14:08.021Z",
       "sponsored": true
     },
     {
@@ -5597,7 +5645,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AlgoPilot-01-press.jpg?itok=1ZQNmnB0",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.265Z",
+      "fetchedAt": "2026-12-27T04:14:07.219Z",
       "sponsored": true
     },
     {
@@ -5613,7 +5661,7 @@
       "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.658Z",
+      "fetchedAt": "2026-12-27T04:14:08.423Z",
       "sponsored": true
     },
     {
@@ -5629,7 +5677,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.677Z",
+      "fetchedAt": "2026-12-27T04:14:07.532Z",
       "sponsored": true
     },
     {
@@ -5645,7 +5693,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.341Z",
+      "fetchedAt": "2026-12-27T04:14:07.279Z",
       "sponsored": true
     },
     {
@@ -5661,7 +5709,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-SES-phd-program-group.jpg?itok=IF47octE",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.266Z",
+      "fetchedAt": "2026-12-27T04:14:07.220Z",
       "sponsored": true
     },
     {
@@ -5677,7 +5725,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.266Z",
+      "fetchedAt": "2026-12-27T04:14:07.221Z",
       "sponsored": true
     },
     {
@@ -5693,7 +5741,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Tech-Podcast-87-Battery-Life-Engineering-for-AI-Glasses-1.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.378Z",
+      "fetchedAt": "2026-12-27T04:14:07.978Z",
       "sponsored": true
     },
     {
@@ -5709,7 +5757,7 @@
       "image": "https://blog.github.com/media/blog/podcast-from-algoraves-to-quantum-computing/strudel-example.png",
       "fallbackImage": "/assets/fallbacks/open-source.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.658Z",
+      "fetchedAt": "2026-12-27T04:14:08.423Z",
       "sponsored": true
     },
     {
@@ -5725,7 +5773,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.266Z",
+      "fetchedAt": "2026-12-27T04:14:07.221Z",
       "sponsored": true
     },
     {
@@ -5741,7 +5789,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.266Z",
+      "fetchedAt": "2026-12-27T04:14:07.222Z",
       "sponsored": true
     },
     {
@@ -5757,7 +5805,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.267Z",
+      "fetchedAt": "2026-12-27T04:14:07.225Z",
       "sponsored": true
     },
     {
@@ -5773,7 +5821,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.831Z",
+      "fetchedAt": "2026-12-27T04:14:07.830Z",
       "sponsored": true
     },
     {
@@ -5789,7 +5837,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.267Z",
+      "fetchedAt": "2026-12-27T04:14:07.226Z",
       "sponsored": true
     },
     {
@@ -5805,7 +5853,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.206Z",
+      "fetchedAt": "2026-12-27T04:14:07.555Z",
       "sponsored": true
     },
     {
@@ -5821,7 +5869,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-ctp-Leinweber-fellows.jpg?itok=p-zgKTWl",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.267Z",
+      "fetchedAt": "2026-12-27T04:14:07.226Z",
       "sponsored": true
     },
     {
@@ -5837,7 +5885,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.839Z",
       "sponsored": true
     },
     {
@@ -5853,7 +5901,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.638Z",
+      "fetchedAt": "2026-12-27T04:14:07.527Z",
       "sponsored": true
     },
     {
@@ -5869,7 +5917,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Velox-Foundation-1.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.378Z",
+      "fetchedAt": "2026-12-27T04:14:07.978Z",
       "sponsored": true
     },
     {
@@ -5885,7 +5933,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.217Z",
+      "fetchedAt": "2026-12-27T04:14:08.031Z",
       "sponsored": true
     },
     {
@@ -5901,7 +5949,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.378Z",
+      "fetchedAt": "2026-12-27T04:14:07.979Z",
       "sponsored": true
     },
     {
@@ -5917,7 +5965,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/08/21/ARCHBLOG-1585-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.080Z",
+      "fetchedAt": "2026-12-27T04:14:07.928Z",
       "sponsored": true
     },
     {
@@ -5933,7 +5981,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/01/ARCHBLOG-1752-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.081Z",
+      "fetchedAt": "2026-12-27T04:14:07.929Z",
       "sponsored": true
     },
     {
@@ -5949,7 +5997,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/01/ARCHBLOG-1633-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.081Z",
+      "fetchedAt": "2026-12-27T04:14:07.930Z",
       "sponsored": true
     },
     {
@@ -5965,7 +6013,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/23/ARCHBLOG-1675-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.082Z",
+      "fetchedAt": "2026-12-27T04:14:07.931Z",
       "sponsored": true
     },
     {
@@ -5981,7 +6029,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z",
+      "fetchedAt": "2026-12-27T04:14:08.183Z",
       "sponsored": true
     },
     {
@@ -5997,7 +6045,7 @@
       "image": "https://martinfowler.com/fragments/fragments-thumb.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -6013,7 +6061,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z",
+      "fetchedAt": "2026-12-27T04:14:08.183Z",
       "sponsored": true
     },
     {
@@ -6029,7 +6077,7 @@
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.379Z",
+      "fetchedAt": "2026-12-27T04:14:07.980Z",
       "sponsored": true
     },
     {
@@ -6045,7 +6093,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.261Z",
+      "fetchedAt": "2026-12-27T04:14:08.069Z",
       "sponsored": true
     },
     {
@@ -6061,7 +6109,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.839Z",
       "sponsored": true
     },
     {
@@ -6077,7 +6125,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.678Z",
+      "fetchedAt": "2026-12-27T04:14:07.532Z",
       "sponsored": true
     },
     {
@@ -6093,7 +6141,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.207Z",
+      "fetchedAt": "2026-12-27T04:14:07.556Z",
       "sponsored": true
     },
     {
@@ -6109,7 +6157,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.832Z",
+      "fetchedAt": "2026-12-27T04:14:07.831Z",
       "sponsored": true
     },
     {
@@ -6125,7 +6173,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.638Z",
+      "fetchedAt": "2026-12-27T04:14:07.528Z",
       "sponsored": true
     },
     {
@@ -6141,7 +6189,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
       "fallbackImage": "/assets/fallbacks/general.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.840Z",
       "sponsored": true
     },
     {
@@ -6157,7 +6205,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.217Z",
+      "fetchedAt": "2026-12-27T04:14:08.031Z",
       "sponsored": true
     },
     {
@@ -6173,7 +6221,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.698Z",
+      "fetchedAt": "2026-12-27T04:14:07.649Z",
       "sponsored": true
     },
     {
@@ -6189,7 +6237,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.261Z",
+      "fetchedAt": "2026-12-27T04:14:08.070Z",
       "sponsored": true
     },
     {
@@ -6205,7 +6253,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:39.678Z",
+      "fetchedAt": "2026-12-27T04:14:07.532Z",
       "sponsored": true
     },
     {
@@ -6221,7 +6269,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/lockbit-ransomwarehelp2.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.207Z",
+      "fetchedAt": "2026-12-27T04:14:07.556Z",
       "sponsored": true
     },
     {
@@ -6237,7 +6285,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ai-privacy-leakage-1152x648.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.840Z",
       "sponsored": true
     },
     {
@@ -6253,7 +6301,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/19/ARCHBLOG-1627-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.082Z",
+      "fetchedAt": "2026-12-27T04:14:07.931Z",
       "sponsored": true
     },
     {
@@ -6269,7 +6317,7 @@
       "image": "https://martinfowler.com/fragments/fragments-thumb.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -6285,7 +6333,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/19/ARCHBLOG-1783-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.083Z",
+      "fetchedAt": "2026-12-27T04:14:07.932Z",
       "sponsored": true
     },
     {
@@ -6301,7 +6349,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/17/ARCHBLOG-1635-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.083Z",
+      "fetchedAt": "2026-12-27T04:14:07.932Z",
       "sponsored": true
     },
     {
@@ -6317,7 +6365,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/05/getty-digital-gavel-1152x648.jpg",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:38.748Z",
+      "fetchedAt": "2026-12-27T04:14:06.841Z",
       "sponsored": true
     },
     {
@@ -6333,7 +6381,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/16/ARCHBLOG-1326-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.084Z",
+      "fetchedAt": "2026-12-27T04:14:07.934Z",
       "sponsored": true
     },
     {
@@ -6349,7 +6397,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/13/ARCHBLOG-1610-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.084Z",
+      "fetchedAt": "2026-12-27T04:14:07.935Z",
       "sponsored": true
     },
     {
@@ -6365,7 +6413,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/13/ARCHBLOG-1774-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.084Z",
+      "fetchedAt": "2026-12-27T04:14:07.935Z",
       "sponsored": true
     },
     {
@@ -6381,7 +6429,7 @@
       "image": "https://martinfowler.com/articles/data-contracts/social-card.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -6397,7 +6445,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/report-uri-csps.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.208Z",
+      "fetchedAt": "2026-12-27T04:14:07.556Z",
       "sponsored": true
     },
     {
@@ -6413,7 +6461,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*A1hYFSHsZ3lenwBF0nBELg.jpeg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.217Z",
+      "fetchedAt": "2026-12-27T04:14:08.032Z",
       "sponsored": true
     },
     {
@@ -6429,7 +6477,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1730-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.085Z",
+      "fetchedAt": "2026-12-27T04:14:07.936Z",
       "sponsored": true
     },
     {
@@ -6445,7 +6493,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -6461,7 +6509,7 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/09/27/ARCHBLOG-1722-featured-image.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.085Z",
+      "fetchedAt": "2026-12-27T04:14:07.936Z",
       "sponsored": true
     },
     {
@@ -6477,7 +6525,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.698Z",
+      "fetchedAt": "2026-12-27T04:14:07.649Z",
       "sponsored": true
     },
     {
@@ -6493,7 +6541,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -6509,7 +6557,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.699Z",
+      "fetchedAt": "2026-12-27T04:14:07.650Z",
       "sponsored": true
     },
     {
@@ -6525,7 +6573,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/haise-ramp-kela.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.208Z",
+      "fetchedAt": "2026-12-27T04:14:07.557Z",
       "sponsored": true
     },
     {
@@ -6541,7 +6589,7 @@
       "image": "https://martinfowler.com/articles/tests-as-data/card.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.911Z",
       "sponsored": true
     },
     {
@@ -6557,7 +6605,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.700Z",
+      "fetchedAt": "2026-12-27T04:14:07.651Z",
       "sponsored": true
     },
     {
@@ -6573,7 +6621,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/ss-orangemencomputer.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.208Z",
+      "fetchedAt": "2026-12-27T04:14:07.557Z",
       "sponsored": true
     },
     {
@@ -6589,7 +6637,7 @@
       "image": "https://martinfowler.com/fragments/fragments-thumb.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.912Z",
       "sponsored": true
     },
     {
@@ -6605,7 +6653,7 @@
       "image": "https://martinfowler.com/articles/durable-execution-agents/card.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.439Z",
+      "fetchedAt": "2026-12-27T04:14:07.912Z",
       "sponsored": true
     },
     {
@@ -6621,7 +6669,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.014Z",
+      "fetchedAt": "2026-12-27T04:14:07.868Z",
       "sponsored": true
     },
     {
@@ -6637,7 +6685,7 @@
       "image": "https://cdn-images-1.medium.com/max/466/1*zkhDdQjtUryvyXdFAoMJoQ.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.218Z",
+      "fetchedAt": "2026-12-27T04:14:08.032Z",
       "sponsored": true
     },
     {
@@ -6653,7 +6701,7 @@
       "image": "https://martinfowler.com/articles/data-product-platform-nav/card.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.912Z",
       "sponsored": true
     },
     {
@@ -6669,7 +6717,7 @@
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/synthient-whitehouse.png",
       "fallbackImage": "/assets/fallbacks/security.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.209Z",
+      "fetchedAt": "2026-12-27T04:14:07.557Z",
       "sponsored": true
     },
     {
@@ -6685,7 +6733,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.014Z",
+      "fetchedAt": "2026-12-27T04:14:07.869Z",
       "sponsored": true
     },
     {
@@ -6701,7 +6749,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.700Z",
+      "fetchedAt": "2026-12-27T04:14:07.651Z",
       "sponsored": true
     },
     {
@@ -6717,7 +6765,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.912Z",
       "sponsored": true
     },
     {
@@ -6733,7 +6781,7 @@
       "image": "https://martinfowler.com/rachels-ramblings/card.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.912Z",
       "sponsored": true
     },
     {
@@ -6749,7 +6797,7 @@
       "image": "https://martinfowler.com/fragments/fragments-thumb.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.913Z",
       "sponsored": true
     },
     {
@@ -6765,7 +6813,7 @@
       "image": "https://cdn-images-1.medium.com/max/1024/1*2TSVpCdPYj4fMMlFPuheCg.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.218Z",
+      "fetchedAt": "2026-12-27T04:14:08.033Z",
       "sponsored": true
     },
     {
@@ -6781,7 +6829,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.700Z",
+      "fetchedAt": "2026-12-27T04:14:07.652Z",
       "sponsored": true
     },
     {
@@ -6797,7 +6845,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.014Z",
+      "fetchedAt": "2026-12-27T04:14:07.869Z",
       "sponsored": true
     },
     {
@@ -6813,7 +6861,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.015Z",
+      "fetchedAt": "2026-12-27T04:14:07.869Z",
       "sponsored": true
     },
     {
@@ -6829,7 +6877,7 @@
       "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
       "fallbackImage": "/assets/fallbacks/rust.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.700Z",
+      "fetchedAt": "2026-12-27T04:14:07.652Z",
       "sponsored": true
     },
     {
@@ -6845,7 +6893,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.015Z",
+      "fetchedAt": "2026-12-27T04:14:07.870Z",
       "sponsored": true
     },
     {
@@ -6861,7 +6909,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.015Z",
+      "fetchedAt": "2026-12-27T04:14:07.871Z",
       "sponsored": true
     },
     {
@@ -6877,7 +6925,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z"
+      "fetchedAt": "2026-12-27T04:14:08.186Z"
     },
     {
       "id": "f949efaaadd1",
@@ -6892,7 +6940,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z"
+      "fetchedAt": "2026-12-27T04:14:08.185Z"
     },
     {
       "id": "cd666e10ae8f",
@@ -6907,7 +6955,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z"
+      "fetchedAt": "2026-12-27T04:14:08.184Z"
     },
     {
       "id": "38b90c5959ba",
@@ -6922,7 +6970,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z",
+      "fetchedAt": "2026-12-27T04:14:08.184Z",
       "sponsored": true
     },
     {
@@ -6938,7 +6986,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z"
+      "fetchedAt": "2026-12-27T04:14:08.184Z"
     },
     {
       "id": "2293cd579b85",
@@ -6953,7 +7001,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z"
+      "fetchedAt": "2026-12-27T04:14:08.183Z"
     },
     {
       "id": "4790b31b3044",
@@ -6968,7 +7016,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z"
+      "fetchedAt": "2026-12-27T04:14:08.183Z"
     },
     {
       "id": "aa4c22f4b58e",
@@ -6983,7 +7031,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.016Z",
+      "fetchedAt": "2026-12-27T04:14:07.872Z",
       "sponsored": true
     },
     {
@@ -6999,7 +7047,7 @@
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.017Z",
+      "fetchedAt": "2026-12-27T04:14:07.874Z",
       "sponsored": true
     },
     {
@@ -7015,7 +7063,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/introducing-mdn-mcp-server/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.428Z",
       "sponsored": true
     },
     {
@@ -7031,7 +7079,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z"
+      "fetchedAt": "2026-12-27T04:14:07.428Z"
     },
     {
       "id": "ca45479e5cd7",
@@ -7046,7 +7094,7 @@
       "image": "https://thegradient.pub/content/images/2026/02/ramelli-featured.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.472Z"
+      "fetchedAt": "2026-12-27T04:14:07.718Z"
     },
     {
       "id": "11e7f6bc3350",
@@ -7061,7 +7109,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/image-formats-codecs-compression-tools/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.428Z",
       "sponsored": true
     },
     {
@@ -7077,7 +7125,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/view-transitions-beginner-guide/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.428Z",
       "sponsored": true
     },
     {
@@ -7093,7 +7141,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/launching-new-front-end/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.428Z",
       "sponsored": true
     },
     {
@@ -7109,7 +7157,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/image-formats-pixels-graphics/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.428Z",
       "sponsored": true
     },
     {
@@ -7125,7 +7173,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/mdn-turns-20/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z"
+      "fetchedAt": "2026-12-27T04:14:07.429Z"
     },
     {
       "id": "1dc008c321b4",
@@ -7140,7 +7188,7 @@
       "image": "https://thegradient.pub/content/images/2025/06/ChatGPT-Image-May-21--2025--11_31_12-AM-copy.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.473Z"
+      "fetchedAt": "2026-12-27T04:14:07.719Z"
     },
     {
       "id": "1e435c8bd02e",
@@ -7155,7 +7203,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/color-models-humans-devices/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.429Z",
       "sponsored": true
     },
     {
@@ -7171,7 +7219,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/h1-element-styles/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z"
+      "fetchedAt": "2026-12-27T04:14:07.429Z"
     },
     {
       "id": "3ec850b7a0da",
@@ -7186,7 +7234,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/global-privacy-control/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.429Z",
       "sponsored": true
     },
     {
@@ -7202,7 +7250,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/javascript-temporal-is-coming/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z"
+      "fetchedAt": "2026-12-27T04:14:07.429Z"
     },
     {
       "id": "632e9534a59b",
@@ -7217,7 +7265,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/fix-image-lcp/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.429Z",
       "sponsored": true
     },
     {
@@ -7233,7 +7281,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/mdn-2024-content-projects/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z"
+      "fetchedAt": "2026-12-27T04:14:07.429Z"
     },
     {
       "id": "2f51f0f54779",
@@ -7248,7 +7296,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/curriculum-learn-web-development/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z"
+      "fetchedAt": "2026-12-27T04:14:07.429Z"
     },
     {
       "id": "6345c2cab529",
@@ -7263,7 +7311,7 @@
       "image": "https://developer.mozilla.org/en-US/blog/daily-holiday-javascript-challenges/featured.png",
       "fallbackImage": "/assets/fallbacks/javascript.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.440Z",
+      "fetchedAt": "2026-12-27T04:14:07.429Z",
       "sponsored": true
     },
     {
@@ -7279,7 +7327,7 @@
       "image": "https://thegradient.pub/content/images/2024/11/DALL-E-2024-11-15-15.40.52---Create-an-abstract-image-that-illustrates-how-ReLU-based-neural-networks-shatter-input-space-into-numerous-polygonal-regions--each-behaving-like-a-lin.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.474Z"
+      "fetchedAt": "2026-12-27T04:14:07.720Z"
     },
     {
       "id": "c380d26cbf1a",
@@ -7294,7 +7342,7 @@
       "image": "https://thegradient.pub/content/images/2024/08/image5.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.474Z"
+      "fetchedAt": "2026-12-27T04:14:07.721Z"
     },
     {
       "id": "075b455d7583",
@@ -7309,7 +7357,7 @@
       "image": "https://thegradient.pub/content/images/2024/07/wellbeing_ai_cover_image.webp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.475Z"
+      "fetchedAt": "2026-12-27T04:14:07.722Z"
     },
     {
       "id": "6e4f8c8087ce",
@@ -7324,7 +7372,7 @@
       "image": "https://thegradient.pub/content/images/2024/04/Screenshot-2024-04-18-at-3.11.18-PM.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.475Z"
+      "fetchedAt": "2026-12-27T04:14:07.723Z"
     },
     {
       "id": "c1b9140b4dde",
@@ -7339,7 +7387,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.031Z"
+      "fetchedAt": "2026-12-27T04:14:08.183Z"
     },
     {
       "id": "86141a80ded5",
@@ -7354,7 +7402,7 @@
       "image": "https://lh7-us.googleusercontent.com/2boKi96oJS5ZuSRrOr2sg4CtRsOM6aH-U-DRXCnxm6AGIPnvGRRJoButHvmUa9w7eakKB8ohKRIsF6oAbt2jN5R0yGOO-yNSIyUZyd3pdC_DJX7mXdNOsdjENfLOJW0dNJQPAIDoSWKdouczvmEnw40",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.476Z"
+      "fetchedAt": "2026-12-27T04:14:07.724Z"
     },
     {
       "id": "e03a8fbe8af2",
@@ -7369,7 +7417,7 @@
       "image": "https://thegradient.pub/content/images/2024/03/temple_run.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.478Z"
+      "fetchedAt": "2026-12-27T04:14:07.727Z"
     },
     {
       "id": "7a21767383b4",
@@ -7384,7 +7432,7 @@
       "image": "https://lh7-us.googleusercontent.com/YS9WFjjuYTq7QkzPnx4xgTQnU0Pmr22i4fEzXXWuBf6wD--eYL8FvdoEpkqlCMKraBaSDuo7j0sWR7ltUaWI31_Bvq9PtJoPpoWRFQnjKOth1P7mnxfzmGT8ppUslOPMhbOzJY49F4IHBMZfyzax18E",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.478Z"
+      "fetchedAt": "2026-12-27T04:14:07.728Z"
     },
     {
       "id": "0ee0b8f51ebf",
@@ -7399,7 +7447,7 @@
       "image": "https://thegradient.pub/content/images/2024/03/Group-66--3-.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.479Z"
+      "fetchedAt": "2026-12-27T04:14:07.728Z"
     },
     {
       "id": "9dc881aa2545",
@@ -7414,7 +7462,7 @@
       "image": "https://thegradient.pub/content/images/2024/02/2.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.479Z"
+      "fetchedAt": "2026-12-27T04:14:07.729Z"
     },
     {
       "id": "9ee2dc8a6067",
@@ -7429,7 +7477,7 @@
       "image": "https://thegradient.pub/content/images/2024/01/image4.jpg",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.480Z"
+      "fetchedAt": "2026-12-27T04:14:07.730Z"
     },
     {
       "id": "4b8482e1914a",
@@ -7444,7 +7492,7 @@
       "image": "https://thegradient.pub/content/images/2023/08/DALL-E-2023-08-21-18.52.00---frothing-waves-in-the-middle-of-the-spillway-of-a-hydroelectric-dam--shown-by-a-bridge-across-a-river-with-many-arches--with-a-fish-jumping-downstream.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.480Z",
+      "fetchedAt": "2026-12-27T04:14:07.731Z",
       "sponsored": true
     },
     {
@@ -7460,7 +7508,7 @@
       "image": "https://lh3.googleusercontent.com/WHPz3vLGaMr2toopTHNgVwz7YDJRqara4Vj9Fxa0EjigyCWlApk42y_pFFUqUXD_-TnCjbTdxZOhtW0JlrxkD2Y9d8mSCpulh6LuoktBWWXclkxCPOzlaqMY18Cn3LY6DtKOXCGhR21XWSxg_SoxKtzwURHMn996upMOykPfmk1CUsKXhlprWypZcDeen2V7oW-mtmaB24_OSXMz1z7-nR7W9OfMsvhou4Vp",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.481Z",
+      "fetchedAt": "2026-12-27T04:14:07.732Z",
       "sponsored": true
     },
     {
@@ -7476,7 +7524,7 @@
       "image": "https://thegradient.pub/content/images/2023/09/alignment.png",
       "fallbackImage": "/assets/fallbacks/ai.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:39.482Z"
+      "fetchedAt": "2026-12-27T04:14:07.733Z"
     },
     {
       "id": "65b8b06ca115",
@@ -7491,7 +7539,7 @@
       "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z"
+      "fetchedAt": "2026-12-27T04:14:07.988Z"
     },
     {
       "id": "0176b3ae9f12",
@@ -7506,7 +7554,7 @@
       "image": "https://lh5.googleusercontent.com/kVHMqIxQ6_y0BNVUrY8fLIyS4ZR61WD1POCDX4lhEyUT3ERxVLZ_l8-dS_qZgzoMC4A4G27valSsTNPdMIm6x-LoqwEY4BpDnPfLLsr9u4KItet_0lChBTnF2QRbRz9acQi131_uAR5m988bkvX3mEs",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z"
+      "fetchedAt": "2026-12-27T04:14:07.989Z"
     },
     {
       "id": "bbc81fd6f424",
@@ -7521,7 +7569,7 @@
       "image": "https://storage.ghost.io/c/64/72/647204cd-7ad2-4539-b98a-3489074b932d/content/images/2024/02/ege6ztj-__squarespace_cacheversion-1689515329345-1.png",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z",
+      "fetchedAt": "2026-12-27T04:14:07.989Z",
       "sponsored": true
     },
     {
@@ -7537,7 +7585,7 @@
       "image": "https://live.staticflickr.com/65535/52705024790_8a89921cfb.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z",
+      "fetchedAt": "2026-12-27T04:14:07.989Z",
       "sponsored": true
     },
     {
@@ -7553,7 +7601,7 @@
       "image": "https://live.staticflickr.com/65535/52567686348_753df29d20_w.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z"
+      "fetchedAt": "2026-12-27T04:14:07.989Z"
     },
     {
       "id": "d01cc8978511",
@@ -7568,7 +7616,7 @@
       "image": "https://live.staticflickr.com/65535/52529671687_3433b320e8_z.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z"
+      "fetchedAt": "2026-12-27T04:14:07.989Z"
     },
     {
       "id": "c033586aeb15",
@@ -7583,7 +7631,7 @@
       "image": "https://live.staticflickr.com/65535/52450419526_dc9077a2d1.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.123Z"
+      "fetchedAt": "2026-12-27T04:14:07.989Z"
     },
     {
       "id": "daf2ae718de8",
@@ -7598,7 +7646,7 @@
       "image": "http://farm3.static.flickr.com/2363/5781449767_54902da8a5_o.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.124Z",
+      "fetchedAt": "2026-12-27T04:14:07.990Z",
       "sponsored": true
     },
     {
@@ -7614,7 +7662,7 @@
       "image": "https://live.staticflickr.com/65535/52201588992_e9ba03fa8f.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.124Z"
+      "fetchedAt": "2026-12-27T04:14:07.990Z"
     },
     {
       "id": "84ab1cc669b8",
@@ -7629,7 +7677,7 @@
       "image": "http://farm3.static.flickr.com/2363/5781449767_54902da8a5_o.jpg",
       "fallbackImage": "/assets/fallbacks/architecture.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-27T03:13:40.124Z",
+      "fetchedAt": "2026-12-27T04:14:07.990Z",
       "sponsored": true
     },
     {
@@ -7645,7 +7693,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z"
+      "fetchedAt": "2026-12-27T04:14:08.185Z"
     },
     {
       "id": "ec52507adcf8",
@@ -7660,7 +7708,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.032Z"
+      "fetchedAt": "2026-12-27T04:14:08.186Z"
     },
     {
       "id": "89eb5721f084",
@@ -7675,7 +7723,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/go.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-27T03:13:40.033Z"
+      "fetchedAt": "2026-12-27T04:14:08.187Z"
     }
   ]
 }
